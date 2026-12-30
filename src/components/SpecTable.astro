@@ -1,0 +1,34 @@
+---
+interface SpecItem {
+  group: string;
+  label: string;
+  value: string;
+}
+interface Props {
+  specs: SpecItem[];
+  lang: 'en' | 'zh';
+}
+const { specs, lang } = Astro.props;
+const isZh = lang === 'zh';
+---
+
+<div class="overflow-x-auto bg-white border border-slate-200 rounded-2xl shadow-sm">
+  <table class="w-full text-left border-collapse">
+    <thead>
+      <tr class="bg-slate-50 border-b border-slate-200 text-xs uppercase tracking-wider text-slate-500">
+        <th class="py-3.5 px-5 font-semibold w-1/4">{isZh ? '分类' : 'Category'}</th>
+        <th class="py-3.5 px-5 font-semibold w-1/4">{isZh ? '参数项' : 'Specification'}</th>
+        <th class="py-3.5 px-5 font-semibold">{isZh ? '参数值' : 'Value'}</th>
+      </tr>
+    </thead>
+    <tbody class="divide-y divide-slate-100 text-sm">
+      {specs.map((item) => (
+        <tr class="hover:bg-slate-50/70 transition">
+          <td class="py-3.5 px-5 font-medium text-slate-500">{item.group}</td>
+          <td class="py-3.5 px-5 font-medium text-slate-800">{item.label}</td>
+          <td class="py-3.5 px-5 text-slate-600">{item.value}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

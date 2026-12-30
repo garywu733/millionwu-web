@@ -1,0 +1,95 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import InquiryForm from '../../components/InquiryForm.astro';
+import g32 from '../../data/products/g32.json';
+---
+
+<Layout title="B2B Smart Glasses OEM/ODM Partner" lang="en">
+  <!-- Hero -->
+  <section class="bg-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-20 lg:py-24 grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-sky-500/20 text-sky-300 border border-sky-400/30 mb-5">
+          Shenzhen Smart Eyewear Supply Chain · Global OEM/ODM
+        </span>
+        <h1 class="text-4xl sm:text-5xl font-bold tracking-tight leading-tight mb-6">
+          AI Smart Glasses Built for Global Brands
+        </h1>
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8">
+          From industrial design and rapid sampling to reliable mass production. Featuring the G32 AI Camera Glasses platform (8MP Sony camera, 2.4GHz Wi-Fi, dual-mic ENC, IP65).
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="/en/products/g32" class="px-6 py-3 rounded-full bg-white text-slate-900 text-sm font-semibold hover:bg-slate-100 transition">
+            Explore G32 Specs
+          </a>
+          <a href="#rfq" class="px-6 py-3 rounded-full border border-slate-600 text-white text-sm font-semibold hover:bg-slate-800 transition">
+            Request Quote
+          </a>
+        </div>
+      </div>
+      <div class="rounded-2xl overflow-hidden border border-slate-700 shadow-2xl">
+        <img src={g32.image} alt={g32.name.en} class="w-full h-auto object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Product Card -->
+  <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <div class="flex items-end justify-between mb-8">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-wider text-sky-600 mb-1">Flagship Platform</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Featured Model</h2>
+      </div>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-sm grid md:grid-cols-2 items-center">
+      <div class="bg-slate-900">
+        <img src={g32.image} alt={g32.name.en} class="w-full h-full object-cover" />
+      </div>
+      <div class="p-8 md:p-10">
+        <span class="text-xs font-semibold text-sky-600 uppercase tracking-wider">APP: {g32.app}</span>
+        <h3 class="text-2xl font-bold text-slate-900 mt-1 mb-2">{g32.name.en}</h3>
+        <p class="text-sm text-slate-500 mb-6">{g32.tagline.en}</p>
+        <ul class="space-y-2.5 text-sm text-slate-700 mb-8">
+          {g32.highlights.en.map((item) => (
+            <li class="flex items-start gap-2">
+              <span class="text-sky-600 font-bold">✓</span>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+        <a href="/en/products/g32" class="inline-flex items-center px-6 py-2.5 rounded-full bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition">
+          View Full Specifications →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OEM Process -->
+  <section id="oem" class="max-w-6xl mx-auto px-4 sm:px-6 py-12">
+    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mb-8 text-center">OEM / ODM Process</h2>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold text-sky-600">01</span>
+        <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Requirement</h3>
+        <p class="text-sm text-slate-600">Confirm target market, specs, and branding scope</p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold text-sky-600">02</span>
+        <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Sampling</h3>
+        <p class="text-sm text-slate-600">Evaluate G32 camera, audio, and EYEVUE app</p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold text-sky-600">03</span>
+        <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Customization</h3>
+        <p class="text-sm text-slate-600">Logo printing, lenses, packaging, and manuals</p>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+        <span class="text-xs font-bold text-sky-600">04</span>
+        <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Delivery</h3>
+        <p class="text-sm text-slate-600">Batch QC inspection and global shipping</p>
+      </div>
+    </div>
+  </section>
+
+  <InquiryForm lang="en" />
+</Layout>

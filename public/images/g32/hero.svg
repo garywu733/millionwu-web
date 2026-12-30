@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g transform="translate(150, 175)" fill="none" stroke="#e2e8f0" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="20" width="210" height="120" rx="34" fill="#0f172a" fill-opacity="0.6"/>
+    <rect x="290" y="20" width="210" height="120" rx="34" fill="#0f172a" fill-opacity="0.6"/>
+    <path d="M210 55 Q250 30 290 55"/>
+    <circle cx="32" cy="52" r="10" fill="#38bdf8" stroke="none"/>
+    <circle cx="468" cy="52" r="6" fill="#94a3b8" stroke="none"/>
+  </g>
+  <text x="400" y="385" font-family="system-ui, sans-serif" font-size="28" font-weight="700" fill="#f8fafc" text-anchor="middle">G32 AI Camera Glasses</text>
+  <text x="400" y="420" font-family="system-ui, sans-serif" font-size="16" fill="#94a3b8" text-anchor="middle">Replace /public/images/g32/hero.svg with your real product photo</text>
+</svg>

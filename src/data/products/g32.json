@@ -1,0 +1,66 @@
+{
+  "slug": "g32",
+  "model": "G32",
+  "name": {
+    "en": "G32 AI Camera Glasses",
+    "zh": "G32 AI 拍照眼镜"
+  },
+  "tagline": {
+    "en": "8MP Sony Camera · 2.4GHz Wi-Fi · Dual-Mic ENC · AI Translation",
+    "zh": "800万索尼摄像头 · 2.4G Wi-Fi · 双麦 ENC 降噪 · AI 翻译"
+  },
+  "app": "EYEVUE",
+  "image": "/images/g32/hero.svg",
+  "highlights": {
+    "en": [
+      "8MP Sony Camera (Photo / Video / App Stabilization)",
+      "2.4GHz Wi-Fi Fast Transfer (Photo / Video / Audio)",
+      "Dual-Mic ENC Noise Reduction & Bluetooth Calling",
+      "AI Voice Wake-up (Hey Alice) & Real-Time Translation",
+      "41g Lightweight TR90 Frame & IP65 Dust/Water Resistant"
+    ],
+    "zh": [
+      "800万像素索尼摄像头（拍照 / 录像 / APP 端防抖）",
+      "2.4GHz Wi-Fi 快速传输照片、视频与录音至手机",
+      "双麦 ENC 通话降噪 + 蓝牙音乐播放",
+      "AI 语音唤醒（Hey Alice）、拍照识物与多语种翻译",
+      "41g 轻质 TR90 镜框 + IP65 点胶防水防汗"
+    ]
+  },
+  "specs": {
+    "en": [
+      { "group": "Basic", "label": "Model", "value": "G32" },
+      { "group": "Basic", "label": "Product Type", "value": "AI Camera Smart Glasses (App: EYEVUE)" },
+      { "group": "Basic", "label": "Frame / Temple Material", "value": "TR90 Frame / ABS+PC Temples" },
+      { "group": "Basic", "label": "Dimensions / Weight", "value": "155 × 45 mm / 41 g" },
+      { "group": "Basic", "label": "Lens Options", "value": "Clear / Sunglasses (Detachable, 2 styles)" },
+      { "group": "Camera", "label": "Sensor / Pixels", "value": "SONY IMX219, 8 MP" },
+      { "group": "Camera", "label": "Stabilization", "value": "App-side EIS (Photo & Video)" },
+      { "group": "Performance", "label": "Local Storage", "value": "4 GB (Optional)" },
+      { "group": "Connectivity", "label": "Wi-Fi", "value": "2.4 GHz (Photo / Video / Audio transfer)" },
+      { "group": "Connectivity", "label": "Control Mode", "value": "Physical button + Slide touch + Voice wake-up (Hey Alice)" },
+      { "group": "Audio & Power", "label": "Microphones", "value": "Dual-mic ENC noise reduction" },
+      { "group": "Audio & Power", "label": "Battery", "value": "270 mAh Li-Po (3.8 V, 1.03 Wh)" },
+      { "group": "Audio & Power", "label": "Charging Interface", "value": "USB Type-C" },
+      { "group": "Durability", "label": "Water Resistance", "value": "IP65 (Dustproof, waterproof, sweatproof)" },
+      { "group": "Package", "label": "In the Box", "value": "Glasses, Charging Cable, Storage Pouch, Cleaning Cloth, Manual, Box" }
+    ],
+    "zh": [
+      { "group": "基础信息", "label": "产品型号", "value": "G32" },
+      { "group": "基础信息", "label": "产品形态", "value": "AI 拍照智能眼镜（配套 APP：EYEVUE）" },
+      { "group": "基础信息", "label": "镜框 / 镜腿材质", "value": "TR90 镜框 / ABS+PC 镜腿" },
+      { "group": "基础信息", "label": "整机尺寸 / 重量", "value": "155 × 45 mm / 41 g" },
+      { "group": "基础信息", "label": "镜片配置", "value": "黑色机身配透明镜片 / 墨镜（可拆卸）" },
+      { "group": "光学与影像", "label": "摄像头 / 像素", "value": "SONY IMX219，800 万像素（8 MP）" },
+      { "group": "光学与影像", "label": "防抖处理", "value": "APP 端防抖（拍照与录像）" },
+      { "group": "算力与存储", "label": "本地存储", "value": "4 GB（可选配）" },
+      { "group": "连接与交互", "label": "Wi-Fi 协议", "value": "2.4 GHz（传图 / 视频 / 录音至手机）" },
+      { "group": "连接与交互", "label": "操控方式", "value": "物理按键 + 滑动触摸 + 语音唤醒（Hey Alice）" },
+      { "group": "声学与电源", "label": "麦克风降噪", "value": "双麦 ENC 降噪" },
+      { "group": "声学与电源", "label": "电池规格", "value": "270 mAh 聚合物锂电池（3.8 V, 1.03 Wh）" },
+      { "group": "声学与电源", "label": "充电方式", "value": "USB Type-C" },
+      { "group": "防护等级", "label": "防尘防水", "value": "IP65（点胶密封工艺）" },
+      { "group": "包装清单", "label": "标准配件", "value": "眼镜、充电线、收纳袋、眼镜布、说明书、包装盒" }
+    ]
+  }
+}
