@@ -1,8 +1,6 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
 
 export default defineConfig({
-  output: 'static',
-  integrations: [tailwind()],
-  site: 'https://www.millionwu.com'
+  site: 'https://garywu733.github.io',
+  base: '/millionwu-web',
 });
